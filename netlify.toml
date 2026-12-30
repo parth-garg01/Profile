@@ -1,9 +1,6 @@
 [build]
-  command = "npm run build"
+  command = "npm run build && npm run test:security"
   publish = "dist"
 
-# Single-page site: any unknown path falls back to the page itself.
-[[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
+# No catch-all redirect: unknown paths must return 404 (see 404.html).
+# Response headers live in public/_headers.

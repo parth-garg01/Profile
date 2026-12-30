@@ -7,6 +7,8 @@ const tunnelHosts = ['.ngrok-free.app', '.ngrok-free.dev', '.ngrok.app', '.ngrok
 // https://vitejs.dev/config/
 export default defineConfig({
     plugins: [react()],
+    // Netlify serves dist/404.html, with a real 404 status, for unknown paths.
+    build: { rollupOptions: { input: ['index.html', '404.html'] } },
     server: { allowedHosts: tunnelHosts },
     preview: { allowedHosts: tunnelHosts },
 })

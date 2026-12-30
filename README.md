@@ -43,4 +43,11 @@ To change any text, edit `src/data/index.js`. To replace the resume, overwrite `
 
 ## Deploy
 
-Netlify builds every push to `main` with `npm run build` and publishes `dist` (see `netlify.toml`).
+Netlify builds every push to `main` and publishes `dist` (see `netlify.toml`). The build stops if a security check fails.
+
+```bash
+npm run build && npm run test:security             # checks dist/, same as Netlify
+npm run test:security -- https://parth01.xyz       # checks the live site, TLS and email DNS
+```
+
+Run the second command after each deploy. `SECURITY.md` has the details.

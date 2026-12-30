@@ -1,7 +1,7 @@
 /** @type {import('tailwindcss').Config} */
 // Design tokens. Ultramarine base, cream type, sun / coral / mint / pink panels, navy ink on light colours.
 export default {
-  content: ['./index.html', './src/**/*.{js,jsx}'],
+  content: ['./index.html', './404.html', './src/**/*.{js,jsx}'],
   theme: {
     screens: {
       sm: '640px',
